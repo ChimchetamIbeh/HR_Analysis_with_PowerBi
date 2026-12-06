@@ -10,17 +10,17 @@ An interactive, four-page Power BI report exploring workforce demographics, depa
 Highlights include 290 employees across 16 departments, an average workforce age of 47, gender distribution, age bands and workforce growth over time.
 
 ### 2. Department Analysis
-![Department Analysis](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/0eb6f71ced653fbc55c8dbf63777d25ff237687ecb5af284948aa83d9a5f1525/Department_Analysis.png)
+![Department Analysis](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/f580ce987bf776dcfd1a0c385542f7fdd7d9b8975b1394fd0a2e662c84754bc6/Department_Analysis.png)
 
 Explores employee headcount by department, average tenure, shift distribution, gender by department and leave hours.
 
 ### 3. Pay & Compensation
-![Pay and Compensation](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/0eb6f71ced653fbc55c8dbf63777d25ff237687ecb5af284948aa83d9a5f1525/Pay_and_Compensation.png)
+![Pay and Compensation](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/f6b2d355c7a3040012207edd51498f14a8d186985f439170e899b5284a490924/Pay_and_Compensation.png)
 
 Examines average pay rate, hourly versus salaried employees, top earners, pay rates by department and pay patterns by tenure.
 
 ### 4. Sales Performance
-![Sales Performance](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/0eb6f71ced653fbc55c8dbf63777d25ff237687ecb5af284948aa83d9a5f1525/Sales_Performance.png)
+![Sales Performance](https://github.com/ChimchetamIbeh/HR_Analysis_with_PowerBi/blob/69926362c0eb39534bfc2003571b183f3584256bf4b08e63dcf3d99e1344aae1/Sales_Performance.png)
 
 Provides supporting business context through sales revenue trends, territory performance and salesperson contribution.
 
